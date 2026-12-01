@@ -100,13 +100,13 @@ figure {
 
 .site-title {
   align-self: center;
+  max-width: 300px;
   padding: var(--title-box-padding);
-  border: 8px solid black;
+  border: var(--title-box-stroke-weight) solid var(--black);
   background: #fff;
   color: #000;
   font-size: var(--h1-size);
-  kerning: 0.5em;
-  font-weight: 900;
+  font-weight: 700;
   line-height: normal;
   text-align: center;
   text-transform: capitalize;
@@ -172,7 +172,6 @@ figure {
 } /* blank line between paragraphs, as in Figma */
 .tile__text ul {
   padding-left: 1.25em;
-  margin-top: 0;
 }
 .tile__text a {
   color: inherit;
@@ -183,7 +182,16 @@ figure {
 
 /* Artifact tile: text + square image that wrap when the row gets narrow */
 .tile--artifact .tile__text {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  flex: 0 1 398px;
   min-width: 300px;
+  max-width: 398px;
+  padding: 0 var(--p-size);
+}
+.tile--artifact .tile__text > * + * {
+  margin-top: 0;
 }
 .tile__figure {
   flex: 1 0 0;
@@ -256,7 +264,7 @@ figure {
 }
 
 .thumb--tool {
-  border-width: 0.25px;
+  border: 0;
   padding: 14px;
 } /* 14px (Figma: 16px) so all four cards fit one row in the 1000px container */
 .thumb--tool img {
@@ -271,9 +279,8 @@ figure {
 }
 .thumb--large img {
   width: 100%;
-  height: 428px;
+  height: 420px;
 }
-
 /* ----------------------------------------------------------------- footer */
 .site-footer__rainbow {
   height: 8px;

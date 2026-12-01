@@ -50,7 +50,7 @@
           <div></div>
           <div></div>
         </div>
-        <h1 class="site-title" href="./">NEUROSPICY</h1>
+        <h1 class="site-title">NEUROSPICY</h1>
         <!-- <img
           class="site-title"
           src="assets/NEURⓘSPICY.png"
@@ -75,8 +75,9 @@
           <div class="tile__content">
             <div class="tile__text">
               <p>
-                I designed Neurospicy as the capstone project for my MA in
-                Graphic and Web Design at Minneapolis College of Art and Design.
+                I designed Neurospicy as the capstone project created for my MA
+                in Graphic and Web Design at Minneapolis College of Art and
+                Design (MCAD).
               </p>
               <p>
                 Neurodiversity is pathologized in society, but it's important to
@@ -87,7 +88,7 @@
             <figure class="tile__figure">
               <img
                 src="assets/driving-visual.png"
-                alt="Neurodiversity among famous figures includes Cher, Michael Phelps, Bill Gates, Daniel Radcliffe, Dan Aykroyd, and Billie Eilish"
+                alt="The Neurospicy wordmark surrounded by neurodivergent public figures: Cher, Michael Phelps, Dan Aykroyd, Bill Gates, Billie Eilish, and Daniel Radcliffe"
               />
             </figure>
           </div>
@@ -130,6 +131,31 @@
           </div>
         </section>
 
+        <section class="tile tile--artifact" id="research-process">
+          <h2 class="section-label">Research Process</h2>
+          <div class="tile__content">
+            <div class="tile__text">
+              <p>
+                Visualizations included bubbles representing relative scale, a
+                floral design with Executive Function at center, and a subway
+                style map.
+              </p>
+              <p>
+                My research surfaced a group of six diagnoses which all related
+                tightly to executive function. That determined what to focus on,
+                and the challenge was to distill it into an information
+                hierarchy.
+              </p>
+            </div>
+            <figure class="tile__figure">
+              <img
+                src="assets/artifact-research.png"
+                alt="Research visualizations: bubbles sized by prevalence for dyslexia, ADHD, dyscalculia, dyspraxia, autism, and Tourette's; a floral diagram with executive function at the center; and a subway style map"
+              />
+            </figure>
+          </div>
+        </section>
+
         <section class="thumb-section" id="tools">
           <h2 class="section-label">Tools</h2>
           <ul class="thumbs">
@@ -142,8 +168,28 @@
               >
             </li>
             <li class="thumb thumb--tool">
+              <img src="assets/tools-colour-contrast-analyser.png" alt="" /><span
+                >Colour Contrast Analyser</span
+              >
+            </li>
+            <li class="thumb thumb--tool">
               <img src="assets/tools-lottiefiles.png" alt="" /><span
-                >LottieFiles</span
+                >Lottie</span
+              >
+            </li>
+            <li class="thumb thumb--tool">
+              <img src="assets/tools-google-translate.png" alt="" /><span
+                >Google Translate</span
+              >
+            </li>
+            <li class="thumb thumb--tool">
+              <img src="assets/tools-lighthouse.png" alt="" /><span
+                >Lighthouse</span
+              >
+            </li>
+            <li class="thumb thumb--tool">
+              <img src="assets/tools-voiceover.png" alt="" /><span
+                >VoiceOver</span
               >
             </li>
             <li class="thumb thumb--tool">
@@ -153,16 +199,58 @@
               <img src="assets/tools-vscode.png" alt="" /><span>VS Code</span>
             </li>
             <li class="thumb thumb--tool">
-              <img src="assets/tools-voiceover.png" alt="" /><span
-                >Apple VoiceOver</span
-              >
-            </li>
-            <li class="thumb thumb--tool">
-              <img src="assets/tools-lighthouse.png" alt="" /><span
-                >Lighthouse</span
+              <img src="assets/tools-claude-code.png" alt="" /><span
+                >Claude Code</span
               >
             </li>
           </ul>
+        </section>
+
+        <section class="tile tile--artifact" id="typography">
+          <h2 class="section-label">Typography</h2>
+          <div class="tile__content">
+            <div class="tile__text">
+              <p>
+                A dyslexic friendly typeface, <strong>Lexend Deca</strong>, is
+                used in all areas including site, forms, reports, and logo.
+              </p>
+              <p>
+                Something I took away from working with Figma Styles on this
+                project, is that Figma will grab the value in the first mode of
+                a variable group, ignoring the value from other modes.
+              </p>
+            </div>
+            <figure class="tile__figure">
+              <img
+                src="assets/artifact-typography.png"
+                alt="Lexend Deca weights from Extra Thin through Black"
+              />
+            </figure>
+          </div>
+        </section>
+
+        <section class="tile tile--artifact" id="color-palette">
+          <h2 class="section-label">Color Palette</h2>
+          <div class="tile__content">
+            <div class="tile__text">
+              <p>
+                The array of colors is based on official colors used by advocacy
+                groups for each the target diagnoses. Colour Contrast Analyser
+                was used during design to test font colors on the various
+                backgrounds.
+              </p>
+              <p>
+                Each color was tokenized, supporting reuse in Figma and in
+                implementation.
+              </p>
+            </div>
+            <figure class="tile__figure">
+              <img
+                src="assets/artifact-color-palette.png"
+                alt="Color swatches for the Neurospicy palette: black, white, gray, red, orange, yellow, green, turquoise, blue, and purple"
+              />
+            </figure>
+          </div>
         </section>
 
         <section class="thumb-section" id="brand-process">
@@ -191,35 +279,107 @@
             </li>
           </ul>
         </section>
-        <section class="tile" id="print-design"></section>
-        <section class="tile">
-          <h2 class="section-label">Typography</h2>
+
+        <section class="tile tile--artifact" id="motion-design">
+          <h2 class="section-label">Motion Design</h2>
           <div class="tile__content">
             <div class="tile__text">
               <p>
-                A dyslexic friendly typeface, <strong>Lexend Deca</strong>, is
-                used in all areas including site, forms, reports, and logo.
+                After an initially static splash screen, I created a series of
+                frames within Figma and configured them to automatically
+                advance.
+              </p>
+              <p>
+                I animated the logo in After Effects and exported it to Lottie.
+                Figma uses a GIF, while the live site uses a Lottie. The small
+                size of the Lottie provided a much faster download than the GIF
+                on the live server.
+              </p>
+            </div>
+            <figure class="tile__figure">
+              <img
+                src="assets/artifact-motion-design.gif"
+                alt="Animated Neurospicy logo, building each key shape out from the executive function arc"
+              />
+            </figure>
+          </div>
+        </section>
+
+        <section class="tile" id="usability-workflows">
+          <h2 class="section-label">Usability Study Workflows</h2>
+          <div class="tile__content">
+            <div class="tile__text">
+              <p>
+                The first flow was seeking information about ADHD and navigates
+                manually.
+              </p>
+              <p>
+                The second workflow was seeking information about memory and
+                uses search.
+              </p>
+              <p>
+                Lastly, after reading about a trait, making a note for
+                themselves about a related life experience.
               </p>
             </div>
           </div>
         </section>
 
-        <section class="tile tile--artifact">
-          <h2 class="section-label">Usability Study 1</h2>
+        <section class="tile" id="usability-feedback">
+          <h2 class="section-label">Usability Study Feedback</h2>
           <div class="tile__content">
             <div class="tile__text">
               <p>
-                I performed a first round usability study using Typeform
-                challenging users to complete three tasks and collect completion
-                status and feedback. All users were able to complete the tasks.
-                One user identified a typo. Another user reported some initial
-                confusion logging on to complete a task, and asked for a more
-                direct path initiate login than selecting sign in from the menu,
-                which helped inform the final design for notes.
+                “The back V shape at top left was a bit small.”<br />
+                “[T]he drop down menu is almost invisible”
+              </p>
+              <p>“...I saw motivation somewhere with an extra letter I in it.”</p>
+              <p>
+                “Make clear how to create a note. Also explain the purpose of its
+                creation; how it is meant to help the user.”
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section class="tile tile--artifact" id="usability-study-update-1">
+          <h2 class="section-label">Usability Study Update 1</h2>
+          <div class="tile__content">
+            <div class="tile__text">
+              <ul>
+                <li>Resized elements in header component.</li>
+                <li>Made Notes responsive to authentication mode.</li>
+                <li>Authenticated users see notes list.</li>
+                <li>
+                  Anonymous users see an introduction to notes, a CTA to sign
+                  in, and an option to print worksheets.
+                </li>
+              </ul>
+            </div>
+            <figure class="tile__figure">
+              <img
+                src="assets/artifact-usability-update-1.png"
+                alt="Two phone screens of the Notes page: an authenticated user's notes list, and the anonymous view with a Sign In button and a Get Worksheets option"
+              />
+            </figure>
+          </div>
+        </section>
+
+        <section class="tile tile--artifact" id="usability-study-update-2">
+          <h2 class="section-label">Usability Study Update 2</h2>
+          <div class="tile__content">
+            <div class="tile__text">
+              <p>
+                The initial print notes wireframe included the header, which is
+                removed in the final design providing a standard print preview
+                experience.
               </p>
             </div>
             <figure class="tile__figure">
-              <img src="assets/artifact-usability-1.png" alt="" />
+              <img
+                src="assets/artifact-usability-update-2.png"
+                alt="Two phone screens of the print notes view: the initial wireframe with the site header, and the final design with only close and print controls"
+              />
             </figure>
           </div>
         </section>
@@ -243,41 +403,6 @@
                 alt="Figma components and variable collections"
               />
             </figure>
-          </div>
-        </section>
-
-        <section class="tile tile--artifact" id="splash-screen-process">
-          <h2 class="section-label">Splash Screen Process</h2>
-          <div class="tile__content">
-            <div class="tile__text">
-              <p>
-                I used a series of frames, auto advancing, to show each of the
-                six key shapes representing the different diagnosises, building
-                on executive function.
-              </p>
-            </div>
-            <figure class="tile__figure">
-              <img
-                src="assets/artifact-splash-screen.png"
-                alt="Sequence of splash screen frames showing the six key shapes"
-              />
-            </figure>
-          </div>
-        </section>
-
-        <section class="tile" id="usability-study-2">
-          <h2 class="section-label">Usability Study 2</h2>
-          <div class="tile__content">
-            <div class="tile__text">
-              <p>
-                Circling back to the same users that participated in the first
-                study provided validation that design changes had addressed
-                earlier friction points. Next step is to work on expanding
-                content under Executive Function, so that there is at least one
-                full path for users to follow through the site, e.g. ADHD and
-                Executive Function.
-              </p>
-            </div>
           </div>
         </section>
 
@@ -306,11 +431,11 @@
           <ul class="thumbs">
             <li class="thumb thumb--large">
               <img
-                src="assets/deliverable-1-worksheets.jpg"
-                alt="Note taking worksheets"
+                src="assets/deliverable-1-worksheets.png"
+                alt="Note taking log sheets"
               />
               <span
-                >Downloadable note taking work sheets with lined and unlined
+                >Downloadable note taking log sheets with lined and unlined
                 versions.</span
               >
             </li>
@@ -331,23 +456,39 @@
           </ul>
         </section>
 
+        <section class="tile tile--artifact" id="proof-of-concept">
+          <h2 class="section-label">Proof of Concept</h2>
+          <div class="tile__content">
+            <div class="tile__text">
+              <p>
+                Explore the
+                <a href="https://natisdale.github.io/neurospicy/" target="_blank"
+                  >live prototype</a
+                >
+                hosted on GitHub Pages.
+              </p>
+            </div>
+            <figure class="tile__figure">
+              <img
+                src="assets/artifact-proof-of-concept.png"
+                alt="The Neurospicy home page in a laptop browser, with the executive function logo and a trait search"
+              />
+            </figure>
+          </div>
+        </section>
+
         <section class="tile" id="next-steps">
           <h2 class="section-label">Next Steps</h2>
           <div class="tile__content">
             <div class="tile__text">
+              <p>Tasks remaining included</p>
               <ul>
                 <li>
-                  Update mobile first design to be responsive on all screens
+                  Content for Dyslexia, Dyspraxia, Dyscalculia, and Tourette’s
                 </li>
-                <li>Choose platform for hosting the site</li>
-                <li>
-                  Create database for user accounts and notes, and implement the
-                  database in the site
-                </li>
-                <li>
-                  Expand content where currently placeholder text is used, and
-                  adding additional content to the site
-                </li>
+                <li>French language support</li>
+                <li>Choose a cloud platform</li>
+                <li>Implement backend architecture</li>
               </ul>
             </div>
           </div>
