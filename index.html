@@ -36,6 +36,11 @@
 
     <link rel="stylesheet" href="css/tokens.css" />
     <link rel="stylesheet" href="css/case-study.css" />
+
+    <script
+      type="module"
+      src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.12.2/dist/dotlottie-wc.js"
+    ></script>
   </head>
   <body>
     <div class="page">
@@ -85,11 +90,16 @@
                 and perspectives. Self-understanding is the key to thriving.
               </p>
             </div>
-            <figure class="tile__figure">
-              <img
-                src="assets/driving-visual.png"
-                alt="The Neurospicy wordmark surrounded by neurodivergent public figures: Cher, Michael Phelps, Dan Aykroyd, Bill Gates, Billie Eilish, and Daniel Radcliffe"
-              />
+            <figure
+              class="tile__figure"
+              role="img"
+              aria-label="Animated Neurospicy logo: the wordmark draws in and each key shape extends from the executive function arc"
+            >
+              <dotlottie-wc
+                src="assets/logo-expansion-final.lottie"
+                autoplay
+                loop
+              ></dotlottie-wc>
             </figure>
           </div>
         </section>
@@ -283,10 +293,12 @@
                 “The back V shape at top left was a bit small.”<br />
                 “[T]he drop down menu is almost invisible”
               </p>
-              <p>“...I saw motivation somewhere with an extra letter I in it.”</p>
               <p>
-                “Make clear how to create a note. Also explain the purpose of its
-                creation; how it is meant to help the user.”
+                “...I saw motivation somewhere with an extra letter I in it.”
+              </p>
+              <p>
+                “Make clear how to create a note. Also explain the purpose of
+                its creation; how it is meant to help the user.”
               </p>
             </div>
           </div>
@@ -412,7 +424,9 @@
             <div class="tile__text">
               <p>
                 Explore the
-                <a href="https://natisdale.github.io/neurospicy/" target="_blank"
+                <a
+                  href="https://natisdale.github.io/neurospicy/"
+                  target="_blank"
                   >live prototype</a
                 >
                 hosted on GitHub Pages.
@@ -456,9 +470,10 @@
               >
             </li>
             <li class="thumb thumb--tool">
-              <img src="assets/tools-colour-contrast-analyser.png" alt="" /><span
-                >Colour Contrast Analyser</span
-              >
+              <img
+                src="assets/tools-colour-contrast-analyser.png"
+                alt=""
+              /><span>Colour Contrast Analyser</span>
             </li>
             <li class="thumb thumb--tool">
               <img src="assets/tools-lottiefiles.png" alt="" /><span
